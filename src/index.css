@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Bold, larger sub-text across cards, pills/badges, subtitles & notes.
+   Headings (h1-h3, text-lg/text-xl/text-2xl/3xl/4xl) and KPI numbers are
+   intentionally untouched — these rules only target small text sizes. */
+.text-\[10px\],
+.text-\[11px\],
+.text-\[12px\],
+.text-\[13px\],
+.text-xs,
+.text-sm,
+.text-base {
+  font-size: 15px !important;
+  line-height: 1.4 !important;
+  font-weight: 700 !important;
+}
+
+@media (min-width: 768px) {
+  .text-\[10px\],
+  .text-\[11px\],
+  .text-\[12px\],
+  .text-\[13px\],
+  .text-xs,
+  .text-sm,
+  .text-base {
+    font-size: 18px !important;
+    line-height: 1.45 !important;
+    font-weight: 700 !important;
+  }
+}
+
+/* Brighten muted grey sub-text so it stays readable on the black canvas. */
+.text-zinc-500,
+.text-neutral-500,
+.text-gray-500,
+.text-zinc-400,
+.text-neutral-400 {
+  color: #d4d4d8 !important;
+}

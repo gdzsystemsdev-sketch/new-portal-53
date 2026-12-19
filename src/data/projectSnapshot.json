@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "tables": {
+    "creators": [],
+    "creator_profiles": [],
+    "staff": [],
+    "tasks": [],
+    "meetings": [],
+    "schedule_shifts": [],
+    "competitions": [],
+    "competition_progress": [],
+    "revenue_entries": [],
+    "csv_files": [],
+    "platform_config": [],
+    "onboarding_applicants": [],
+    "library_resources": [],
+    "payouts": [],
+    "payment_configs": [],
+    "model_onboarding": []
+  },
+  "kv": {}
+}
